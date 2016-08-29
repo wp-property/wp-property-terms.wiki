@@ -6,4 +6,4 @@
 
 #Get Started
 * [[Overview]]
-*[[Translating]]
+* [[Translating]]
