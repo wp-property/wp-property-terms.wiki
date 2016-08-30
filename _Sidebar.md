@@ -3,7 +3,7 @@
 #Intro
 * [[Home]]
 * [[Product Installation]]
+* [[Translating]]
 
 #Get Started
 * [[Overview]]
-* [[Translating]]
