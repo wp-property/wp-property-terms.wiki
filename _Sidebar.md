@@ -2,8 +2,8 @@
 
 ####Intro
 * [[Home]]
-* [[Product Installation]]
-* [[Translating]]
+* [Installation](WP-Property-Terms-Installation)
+* [Translating](Translating-WP-Property-Terms)
 
 ####Get Started
-* [[Overview]]
+* [Overview](WP-Property-Terms-Overview)
