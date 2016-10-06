@@ -1,5 +1,3 @@
-#Here are the instructions for translating add-ons:
-
 1. Download [Poedit](https://poedit.net/) to your PC. 
 2. Translate the file which is located in "plug-in name"/static/language folder. 
 3. Name the translated file accordingly: wp-property-terms-dk_DK.po  (if this is for wp-property-terms for dutch translation). Make sure that the abbreviations are correct.
