@@ -68,11 +68,6 @@ Each add-on you can use on two sites. So if you need to test between staging and
 
 From here you can ‘deactivate’ your license key:
 
-</div>
-
-</div>
-
-[![](https://storage.googleapis.com/media.usabilitydynamics.com/2014/10/66a7d124-deactivate-license.png)](//storage.googleapis.com/media.usabilitydynamics.com/2014/10/66a7d124-deactivate-license.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2014/10/66a7d124-deactivate-license.png)
 
 Then you can reactivate the same license by going to your other WordPress site’s Dashboard where it says WP-Property Licenses, and copy and paste your license and hit enter. Follow the steps above for Adding Licenses if needed. 
-
