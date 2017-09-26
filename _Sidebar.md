@@ -5,4 +5,6 @@
 * [Installation](WP-Property-Terms-Installation)
 * [Translating](Translating-WP-Property-Terms)
 
+### Get Started
+* [Search and Overview](Search-and-Overview)
 
