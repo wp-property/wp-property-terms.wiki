@@ -111,17 +111,6 @@ Do you want to show only properties which have specific term? It's easy! Just ex
 
 </table>
 
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
 
 
 _Be aware! To prevent issues with property search, be sure your Taxonomies do not have similar slugs with Property Attributes' slugs._
