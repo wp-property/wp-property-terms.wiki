@@ -7,4 +7,5 @@
 
 ### Get Started
 * [Search and Overview](Search-and-Overview)
+* [Shortcode](Shortcode)
 
