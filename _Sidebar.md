@@ -6,6 +6,6 @@
 * [Translating](Translating-WP-Property-Terms)
 
 ### Get Started
-* [Search and Overview](Search-and-Overview)
+* [Search and Overview of Properties](Search-and-Overview-of-Properties)
 * [Shortcode](Shortcode)
 
