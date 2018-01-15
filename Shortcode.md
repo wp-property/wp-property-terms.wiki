@@ -71,3 +71,4 @@ Cheat Sheet for [property_terms] Shortcode
 </tbody>
 
 </table>
+
