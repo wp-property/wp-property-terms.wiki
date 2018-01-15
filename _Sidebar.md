@@ -8,5 +8,3 @@
 ### Get Started
 * [Search and Overview of Properties](Search-and-Overview-of-Properties)
 * [Shortcode](Shortcode)
-
-
