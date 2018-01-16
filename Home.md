@@ -1,4 +1,4 @@
-###Welcome to the WP-Property: Terms wiki!
+### Welcome to the WP-Property: Terms wiki!
 
 Out of the box, WP-Property provides you with the Features and Community Features taxonomies. This free add-on allows you to create any number of additional taxonomies and categorize your listings into search-friendly terms. To enhance your site's SEO, unique landing pages may be created for certain terms, using this add-on.
 
