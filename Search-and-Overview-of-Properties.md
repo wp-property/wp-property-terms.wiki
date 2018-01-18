@@ -10,3 +10,5 @@ Do you want to show only properties which have specific term? It's easy! Just ex
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2015/06/2045d9fa-wpp.terms_.screen7.png)
 
+
+
